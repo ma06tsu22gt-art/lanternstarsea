@@ -27,6 +27,10 @@ def main():
     ap.add_argument("--msg", default="")
     ap.add_argument("--title-en", default="")
     ap.add_argument("--msg-en", default="")
+    # 言語ごとの文（1.5.6 以降のアプリが読む。空ならその言語の人には英語、英語も空なら日本語。2026-12-01）
+    for code, key in (("zh-hans", "ZhHans"), ("zh-hant", "ZhHant"), ("ko", "Ko")):
+        ap.add_argument("--title-" + code, dest="title" + key, default="")
+        ap.add_argument("--msg-" + code, dest="msg" + key, default="")
     ap.add_argument("--crystals", type=int, default=0)
     ap.add_argument("--fuel", type=int, default=0)
     ap.add_argument("--credits", type=int, default=0)
@@ -59,6 +63,8 @@ def main():
     g = {"id": gid, "to": to, "from": frm, "until": until, "title": a.title, "msg": a.msg}
     if a.title_en: g["titleEn"] = a.title_en
     if a.msg_en: g["msgEn"] = a.msg_en
+    for k in ("titleZhHans", "msgZhHans", "titleZhHant", "msgZhHant", "titleKo", "msgKo"):
+        if getattr(a, k): g[k] = getattr(a, k)
     for k in ("crystals", "fuel", "credits", "materials", "medals"):
         v = getattr(a, k)
         if v > 0: g[k] = v
