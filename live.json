@@ -44,6 +44,23 @@
    "titleEn": "Thank you for your report, and our apologies",
    "msgEn": "Thank you for reporting the EXP display and the SSR commanders' CO skill issues. We apologize for the trouble. Please accept these Star Crystals as our thanks and apology.",
    "crystals": 3000
+  },
+  {
+   "id": "G-20261210-01",
+   "to": "all",
+   "from": "2026-12-10",
+   "until": "2027-01-31",
+   "title": "SSR 指揮官「司令官級」スキルの不具合のお詫び",
+   "msg": "SSR 指揮官の「司令官級」スキル（常時効果）が、戦闘で働いていない不具合がありました。バージョン 1.5.9 で修正しました。ご迷惑をおかけし申し訳ございません。お詫びとして星晶石をお送りします。",
+   "titleEn": "Apology: SSR Commanders' CO Skill Bug",
+   "msgEn": "The CO skills (passive effects) of SSR commanders were not working in battle. This has been fixed in version 1.5.9. We apologize for the inconvenience. Please accept these Star Crystals.",
+   "titleZhHans": "关于SSR指挥官「司令官级」技能故障的致歉",
+   "msgZhHans": "SSR指挥官的「司令官级」技能（常驻效果）在战斗中未能生效。该问题已在1.5.9版本中修复。给您带来不便，深表歉意。特此赠送星晶石作为补偿。",
+   "titleZhHant": "關於SSR指揮官「司令官級」技能故障的致歉",
+   "msgZhHant": "SSR指揮官的「司令官級」技能（常駐效果）在戰鬥中未能生效。該問題已在1.5.9版本中修正。造成您的不便，深感抱歉。特此贈送星晶石作為補償。",
+   "titleKo": "SSR 지휘관 「사령관급」 스킬 오류 사과",
+   "msgKo": "SSR 지휘관의 「사령관급」 스킬(상시 효과)이 전투에서 작동하지 않는 오류가 있었습니다. 버전 1.5.9에서 수정했습니다. 불편을 드려 죄송합니다. 사과의 의미로 성정석을 보내드립니다.",
+   "crystals": 1500
   }
  ]
 }
