@@ -61,6 +61,23 @@
    "titleKo": "SSR 지휘관 「사령관급」 스킬 오류 사과",
    "msgKo": "SSR 지휘관의 「사령관급」 스킬(상시 효과)이 전투에서 작동하지 않는 오류가 있었습니다. 버전 1.5.9에서 수정했습니다. 불편을 드려 죄송합니다. 사과의 의미로 성정석을 보내드립니다.",
    "crystals": 1500
+  },
+  {
+   "id": "G-20261221-01",
+   "to": "all",
+   "from": "2026-12-21",
+   "until": "2027-01-31",
+   "title": "バージョン2.0.0 記念のプレゼント",
+   "msg": "バージョン2.0.0 を公開しました。週替わりのボス4体と戦うレイドボス戦、ほかの提督の艦隊と戦う対戦（PvP）と週のランキング、上限突破した指揮官の特別イラスト、新しくなった艦の3Dモデル、昇進ごとの能力値アップ、哨戒の再派遣などを追加しました。アップデートを記念して星晶石をお送りします。これからも星海のランタンをよろしくお願いいたします。",
+   "titleEn": "Version 2.0.0 Celebration Gift",
+   "msgEn": "Version 2.0.0 is here! New: Raid battles against 4 weekly bosses, PvP battles against other admirals' fleets with weekly rankings, special art for Limit Broken commanders, new 3D ship models, stat boosts on promotion, one-tap patrol redeploy, and more. To celebrate, please accept these Star Crystals. Thank you for playing Lantern of the Star Sea!",
+   "titleZhHans": "2.0.0版本纪念礼物",
+   "msgZhHans": "2.0.0版本已上线！新增每周轮换4位首领的团队首领战、与其他提督舰队对战的PvP及每周排行榜、突破上限指挥官的特别插画、全新的舰船3D模型、每次晋升提升能力值、巡逻一键再派遣等内容。为纪念本次更新，特此赠送星晶石。今后也请多多支持《星海之灯》！",
+   "titleZhHant": "2.0.0版本紀念禮物",
+   "msgZhHant": "2.0.0版本已上線！新增每週輪替4位首領的團隊首領戰、與其他提督艦隊對戰的PvP及每週排行榜、突破上限指揮官的特別插畫、全新的艦船3D模型、每次晉升提升能力值、巡邏一鍵再派遣等內容。為紀念本次更新，特此贈送星晶石。今後也請多多支持《星海之燈》！",
+   "titleKo": "버전 2.0.0 기념 선물",
+   "msgKo": "버전 2.0.0을 공개했습니다. 주마다 바뀌는 보스 4체와 싸우는 레이드 보스전, 다른 제독의 함대와 싸우는 대전(PvP)과 주간 랭킹, 한계 돌파한 지휘관의 특별 일러스트, 새로워진 함선 3D 모델, 승진할 때마다 능력치 상승, 초계 재파견 등을 추가했습니다. 업데이트를 기념하여 성정석을 보내드립니다. 앞으로도 성해의 랜턴을 잘 부탁드립니다.",
+   "crystals": 300
   }
  ]
 }
